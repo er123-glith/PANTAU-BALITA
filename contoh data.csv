@@ -1,0 +1,11 @@
+No.,Kode Balita,RW,Umur,BB (Berat Badan),TB (Tinggi Badan),Pekerjaan Ayah,Usia Orang Tua,Pendidikan Orang Tua,Faktor Risiko,Status Gizi,Tanggal Periksa
+1,CONTOH-001,RW 1,2 th 0 bulan,"12,1","87,0",Guru,31,S1,Tidak ada faktor risiko signifikan,Gizi baik,2026-01-05
+2,CONTOH-002,RW 1,3 th 4 bulan,"11,2","88,5",Buruh,29,SLTP,"BBLR (Berat Badan Lahir Rendah), ASI tidak eksklusif","Stunting, perlu penanganan",2026-01-05
+3,CONTOH-003,RW 2,1 th 6 bulan,"10,8","81,5",Pedagang,27,SLTA,Tidak ada faktor risiko signifikan,Gizi baik,2026-01-06
+4,CONTOH-004,RW 2,2 th 7 bulan,"11,0","86,0",Petani,35,SD,Sanitasi dan air bersih kurang memadai,Berisiko stunting,2026-01-06
+5,CONTOH-005,RW 3,4 th 2 bulan,"16,4","103,5",PNS,38,S1,Tidak ada faktor risiko signifikan,Gizi baik,2026-01-07
+6,CONTOH-006,RW 3,1 th 11 bulan,"8,9","83,0",Sopir,33,SLTA,Riwayat penyakit infeksi berulang,"Gizi kurang, perlu pemantauan",2026-01-07
+7,CONTOH-007,RW 4,3 th 0 bulan,"14,2","95,5",Karyawan Swasta,30,D3,Tidak ada faktor risiko signifikan,Gizi baik,2026-01-08
+8,CONTOH-008,RW 4,0 th 9 bulan,"8,6","71,0",Wiraswasta,26,SLTA,ASI tidak eksklusif,Gizi baik,2026-01-08
+9,CONTOH-009,RW 5,2 th 3 bulan,"10,7","84,0",Nelayan,40,SLTP,"Riwayat penyakit infeksi berulang, Sanitasi dan air bersih kurang memadai",Berisiko stunting,2026-01-09
+10,CONTOH-010,RW 5,4 th 8 bulan,"17,5","107,0",Swasta,34,STM,Tidak ada faktor risiko signifikan,Gizi baik,2026-01-09
