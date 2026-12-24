@@ -137,7 +137,7 @@ TODAY()
 
 ## Cara membuat ulang aplikasi
 
-1. Buat Google Sheets baru, lalu impor `contoh-data.csv` lewat **File > Import**.
+1. Buat Google Sheets baru, lalu impor `contoh data.csv` lewat **File > Import**.
 2. Pastikan lokal spreadsheet adalah **Indonesia** (**File > Settings**), karena angka desimal pada file contoh memakai koma.
 3. Ganti nama sheet menjadi `DATA TPK`.
 4. Buka [AppSheet](https://www.appsheet.com), lalu pilih **Create > App > Start with existing data** dan pilih spreadsheet tersebut.
