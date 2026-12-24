@@ -183,4 +183,5 @@ Data asli **tidak disertakan** dalam repositori ini. File `contoh-data.csv` selu
 
 ## Pembuat
 
-**Rahmat**, mahasiswa Bisnis Digital
+**Rahmat Hadi Saputra**, mahasiswa Bisnis Digital 2023
+
